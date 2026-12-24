@@ -1,0 +1,5 @@
+Copyright (c) 2026 [Muhammad Khubaib Khan]. All Rights Reserved.
+
+No permission is granted to use, copy, modify or distribute this code without prior written permission from the author.
+
+To request permission, open an issue in this repository.
